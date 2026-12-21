@@ -28,7 +28,7 @@ from .const import (
 
 _LOGGER: logging.Logger = logging.getLogger(__package__)
 
-DEFAULT_UPDATE_RATE = 30
+DEFAULT_UPDATE_RATE = 5 * 60
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry):
